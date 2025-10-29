@@ -1,0 +1,157 @@
+{
+  "storymap": {
+    "call_to_action": true,
+    "language": "en",
+    "map_type": "osm:standard",
+    "font_css": "stock:roboto-megrim",
+    "storymap": {
+      "slides": [
+        {
+          "type": "overview",
+          "text": {
+            "headline": "The Evolution of the NBA",
+            "text": "Tracing the league\u2019s journey from small-town roots to global dominance."
+          },
+          "media": {
+            "url": "https://upload.wikimedia.org/wikipedia/en/0/03/National_Basketball_Association_logo.svg",
+            "caption": "National Basketball Association Logo"
+          },
+          "location": {
+            "lat": 39.8283,
+            "lon": -98.5795,
+            "zoom": 4,
+            "name": "United States"
+          }
+        },
+        {
+          "text": {
+            "headline": "The Birth of the NBA (1946)",
+            "text": "In 1946, the Basketball Association of America (BAA) formed in New York City. Three years later, it merged with the National Basketball League (NBL) to create the NBA. The league started with just 11 teams, fighting for survival in a post-war America."
+          },
+          "media": {
+            "url": "https://upload.wikimedia.org/wikipedia/commons/4/4b/Madison_Square_Garden_1946.jpg",
+            "caption": "Madison Square Garden, where the first NBA games were held."
+          },
+          "location": {
+            "lat": 40.7505,
+            "lon": -73.9934,
+            "zoom": 6,
+            "name": "New York City, USA"
+          }
+        },
+        {
+          "text": {
+            "headline": "The Rise of the Celtics Dynasty (1957\u20131969)",
+            "text": "Bill Russell led the Boston Celtics to **11 championships in 13 years**, redefining defense and team chemistry. This era established the NBA as a major professional sport."
+          },
+          "media": {
+            "url": "https://upload.wikimedia.org/wikipedia/commons/1/1a/Bill_Russell_1966.jpg",
+            "caption": "Bill Russell leading the Celtics dynasty in the 1960s."
+          },
+          "location": {
+            "lat": 42.3601,
+            "lon": -71.0589,
+            "zoom": 6,
+            "name": "Boston, Massachusetts"
+          }
+        },
+        {
+          "text": {
+            "headline": "Showtime Lakers & Bird\u2019s Celtics (1980s)",
+            "text": "The 1980s were fueled by the Lakers\u2013Celtics rivalry. *Magic Johnson\u2019s fast-break \u201cShowtime\u201d offense* clashed with *Larry Bird\u2019s cold-blooded precision.* The league\u2019s popularity exploded on national TV."
+          },
+          "media": {
+            "url": "https://upload.wikimedia.org/wikipedia/commons/2/27/Magic_Johnson_Larry_Bird_1987.jpg",
+            "caption": "Magic Johnson and Larry Bird defined a generation of NBA fans."
+          },
+          "location": {
+            "lat": 34.0522,
+            "lon": -118.2437,
+            "zoom": 5,
+            "name": "Los Angeles, California"
+          }
+        },
+        {
+          "text": {
+            "headline": "The Jordan Era (1990s)",
+            "text": "Michael Jordan became a global icon. With six championships, two three-peats, and endless highlights, he elevated basketball into pop culture dominance. Nike, Gatorade, and the NBA\u2019s marketing power changed sports forever."
+          },
+          "media": {
+            "url": "https://upload.wikimedia.org/wikipedia/commons/4/4b/Michael_Jordan_in_1997.jpg",
+            "caption": "Michael Jordan leading the Chicago Bulls to dominance."
+          },
+          "location": {
+            "lat": 41.8781,
+            "lon": -87.6298,
+            "zoom": 6,
+            "name": "Chicago, Illinois"
+          }
+        },
+        {
+          "text": {
+            "headline": "Globalization of the Game (2000s)",
+            "text": "With stars like Yao Ming, Dirk Nowitzki, and Manu Gin\u00f3bili, the NBA became a worldwide phenomenon. Games aired in over 200 countries, and international players started reshaping team dynamics and fan bases."
+          },
+          "media": {
+            "url": "https://upload.wikimedia.org/wikipedia/commons/7/77/Yao_Ming_2006.jpg",
+            "caption": "Yao Ming helped the NBA expand into Asia and beyond."
+          },
+          "location": {
+            "lat": 39.9042,
+            "lon": 116.4074,
+            "zoom": 4,
+            "name": "Beijing, China"
+          }
+        },
+        {
+          "text": {
+            "headline": "The Warriors Revolution (2015\u20132019)",
+            "text": "Steph Curry and the Golden State Warriors rewrote basketball\u2019s playbook with their emphasis on **three-point shooting, spacing, and pace** \u2014 ushering in the era of analytics-driven basketball."
+          },
+          "media": {
+            "url": "https://upload.wikimedia.org/wikipedia/commons/3/35/Stephen_Curry_Shooting_2015.jpg",
+            "caption": "Steph Curry revolutionized modern basketball with his range and style."
+          },
+          "location": {
+            "lat": 37.7749,
+            "lon": -122.4194,
+            "zoom": 6,
+            "name": "San Francisco, California"
+          }
+        },
+        {
+          "text": {
+            "headline": "The Modern Era (2020s)",
+            "text": "Today\u2019s NBA is more international and dynamic than ever. MVPs from Europe and Africa dominate headlines, while the league embraces tech, analytics, and social change on a global stage."
+          },
+          "media": {
+            "url": "https://upload.wikimedia.org/wikipedia/commons/0/02/Giannis_Antetokounmpo_2022.jpg",
+            "caption": "Giannis Antetokounmpo, Nikola Jokic, and Luka Don\u010di\u0107 lead the new generation."
+          },
+          "location": {
+            "lat": 39.0997,
+            "lon": -94.5786,
+            "zoom": 5,
+            "name": "United States (Global NBA Influence)"
+          }
+        },
+        {
+          "text": {
+            "headline": "From Hardwood Dreams to Global Legacy",
+            "text": "From smoky gyms to billion-dollar arenas, the NBA\u2019s evolution mirrors the world\u2019s \u2014 faster, smarter, and more connected than ever before. The game never stops growing."
+          },
+          "media": {
+            "url": "https://upload.wikimedia.org/wikipedia/commons/d/d2/NBA_Global_Games_2014.jpg",
+            "caption": "NBA Global Games showcasing the sport\u2019s worldwide impact."
+          },
+          "location": {
+            "lat": 0,
+            "lon": 0,
+            "zoom": 2,
+            "name": "Global Stage"
+          }
+        }
+      ]
+    }
+  }
+}
